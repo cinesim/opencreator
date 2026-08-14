@@ -1,0 +1,20 @@
+[package]
+name = "opencreator"
+version = "0.1.0"
+edition = "2024"
+description = "A Rust-first, cross-platform video editor prototype"
+license = "GPL-3.0-only"
+
+[dependencies]
+anyhow = "1.0"
+egui = "0.35"
+egui-wgpu = "0.35"
+egui-winit = "0.35"
+pollster = "0.4"
+wgpu = "29"
+winit = "0.30"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+strip = true
